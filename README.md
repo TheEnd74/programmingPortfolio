@@ -2,6 +2,19 @@
 
 ## Term 1 Projects
 
+## Flappy Plane
+A group project created to give a Flappy Bird style gameplay in the style of aviation. It has reprogrammable controls, a bird projectiles, a point and high-score system, and a secret hard mode.
+
+### Main Menu
+![flappyPlaneMainMenu](https://github.com/TheEnd74/programmingPortfolio/blob/main/images/flappyPlaneMainMenu.png?raw=true)
+
+### Controls Menu
+![flappyPlaneControlsMenu](https://github.com/TheEnd74/programmingPortfolio/blob/main/images/flappyPlaneControlsMenu.png?raw=true)
+
+### Example Gameplay
+![flappyPlaneExampleGameplay](https://github.com/TheEnd74/programmingPortfolio/blob/main/images/flappyPlaneGameplay.png?raw=true)
+
+
 ## Calculatinator
 
 ### Basic Mode
