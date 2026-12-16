@@ -4,6 +4,7 @@
 
 ## Flappy Plane
 [Link to game](https://github.com/Planeperson/programmingteam6)
+
 A group project created to give a Flappy Bird style gameplay in the style of aviation. It has reprogrammable controls, a bird projectiles, a point and high-score system, and a secret hard mode.
 
 ### Main Menu
